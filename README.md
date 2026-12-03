@@ -2,11 +2,17 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**5** solved · 0 problems · 0 labs · 2 math · 3 intuition
+**6** solved · 1 problems · 0 labs · 2 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://shemo203.github.io/deep-ml/) to replay this filling in over time.
+
+## Problems
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Implement Orthogonal Projection of a Vector onto a Line](https://www.deep-ml.com/problems/66) | easy | 2026-12-03 | [solution](problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line) |
 
 ## Math
 
