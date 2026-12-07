@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:26:23.847Z",
+  "generated_at": "2026-12-07T08:28:04.237Z",
   "items": {
     "intuition:how-wrong": {
       "kind": "intuition",
@@ -133,6 +133,19 @@
       "path": "intuition/fair-share-fair-share",
       "first_solved_at": "2026-12-07T08:26:22.927Z",
       "last_pushed_at": "2026-12-07T08:26:22.927Z",
+      "language": "python",
+      "lines": 4
+    },
+    "intuition:the-billionaire": {
+      "kind": "intuition",
+      "id": "the-billionaire",
+      "title": "The billionaire",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/the-billionaire",
+      "path": "intuition/the-billionaire-the-billionaire",
+      "first_solved_at": "2026-12-07T08:28:03.450Z",
+      "last_pushed_at": "2026-12-07T08:28:03.450Z",
       "language": "python",
       "lines": 4
     }
