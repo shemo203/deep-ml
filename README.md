@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**13** solved · 2 problems · 0 labs · 4 math · 7 intuition
+**14** solved · 2 problems · 0 labs · 4 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -28,6 +28,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Average growth](https://www.deep-ml.com/intuition/average-growth) | easy | 2026-12-07 | [solution](intuition/average-growth-average-growth) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-07 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-07 | [solution](intuition/grade-calculator-grade-calculator) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-02 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
