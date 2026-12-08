@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:01:12.580Z",
+  "generated_at": "2026-12-08T14:04:41.848Z",
   "items": {
     "intuition:how-wrong": {
       "kind": "intuition",
@@ -248,6 +248,19 @@
       "last_pushed_at": "2026-12-08T12:01:11.186Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:354": {
+      "kind": "problem",
+      "id": "354",
+      "title": "Handle Missing Data with Imputation",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/354",
+      "path": "problems/0354-handle-missing-data-with-imputation",
+      "first_solved_at": "2026-12-08T14:04:40.462Z",
+      "last_pushed_at": "2026-12-08T14:04:40.462Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
